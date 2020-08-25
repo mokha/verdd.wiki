@@ -2,10 +2,10 @@
 
 ## Outline
 - [Introduction](#introduction)
-- [Installation](Installation.md)
-- [Commands](Commands.md)
-- [Localization](Localization.md)
-- [Use-cases](Use-cases.md)
+- [Installation](Installation)
+- [Commands](Commands)
+- [Localization](Localization)
+- [Use-cases](Use-cases)
 
 ## Introduction
 
