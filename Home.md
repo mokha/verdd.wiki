@@ -1,11 +1,11 @@
 # Veʹrdd
 
 ## Outline
-- [Introduction](introduction)
-- [Installation](/Installation.md)
-- [Commands](/Commands.md)
-- [Localization](/Localization.md)
-- [Use-cases](/Use-cases.md)
+- [Introduction](#introduction)
+- [Installation](Installation.md)
+- [Commands](Commands.md)
+- [Localization](Localization.md)
+- [Use-cases](Use-cases.md)
 
 ## Introduction
 
@@ -19,7 +19,7 @@ The framework is built in Django and has a web-interface along with a list of
 terminal commands such as exporting the information to Giella and Apertium XMLs,
 and LaTeX.
 
-![Screenshot of Veʹrdd](/img/screenshot.png?raw=true "Screenshot of Veʹrdd")
+![Screenshot of Veʹrdd](img/screenshot.png?raw=true "Screenshot of Veʹrdd")
 
 ### Features
 Veʹrdd is rich in features, the main ones are:
