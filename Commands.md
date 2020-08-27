@@ -25,7 +25,8 @@ python manage.py export_dix -d ./local/xmls/ -s myv -t mdf
 ```
 
 ## Import Dix
-This command imports the content of a all translation relations in an Apertium's bidirectional DIX file. The file to import is indicated using (`-f`), and the source and target languages are specified using (`-s` and `-t` respectively). Optionally, a boolean flag can be passed to skip querying the mediawiki side on Akusanat.com (`--ignore-affiliations`). An example for importing myv-mdf translations while ignoring
+This command imports the content of a all translation relations in an Apertium's bidirectional DIX file. The file to import is indicated using (`-f`), and the source and target languages are specified using (`-s` and `-t` respectively). Optionally, a boolean flag can be passed to skip querying the mediawiki side on Akusanat.com (`--ignore-affiliations`). An example for importing myv-mdf translations while ignoring the retrial of Akusanat affiliations:
+
 ```sh
 python manage.py import_dix -f ./local/xmls/apertium-myv-mdf/apertium-myv-mdf.myv-mdf.dix -s myv -t mdf --ignore-affiliations
 ```
