@@ -1,6 +1,6 @@
 # Localization
 
-Veʹrdd is currently localized into English, Finnish, Spanish, Portuguese, Russian and Erzya. To add translate the system into a new language, generate the .po files by running the following command with the desired language code (`ar` in this example).
+Veʹrdd is currently localized into English, Finnish, Spanish, Portuguese, Russian and Erzya. To translate the system into a new language, generate the .po files by running the following command with the desired language code (`ar` in this example).
 
 ```sh
 python manage.py makemessages -l 'ar' # ar=Arabic
